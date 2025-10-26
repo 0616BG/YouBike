@@ -1,0 +1,103 @@
+form {
+  width: 70%;
+  margin: 0 auto;
+}
+
+#title {
+  margin: 30px 0 10px 0;
+}
+
+small {
+  color: gray;
+  font-weight: 400;
+}
+
+#sourceLink {
+  color: gray;
+  font-weight: 400;
+}
+
+#searchBox {
+  display: flex;
+  width: 100%; /* 內部元素滿版 */
+  margin: 0 auto;
+}
+
+#keywords,
+#searchButton {
+  height: 60px;
+  box-sizing: border-box; /* 讓高度包含 padding 與 border */
+  font-size: 26px;
+  padding: 0 10px;
+  border-radius: 4px;
+  vertical-align: middle; /* 對齊 */
+}
+
+#keywords {
+  flex: 1; /* 自動撐滿剩餘空間 */
+  margin-right: 10px; /* 搜尋框和按鈕間距 */
+  border: 1px solid #ccc;
+  outline: none; /* 去掉預設 focus 輪廓線 */
+}
+
+#keywords:focus {
+  border: 2px solid #66b2ff; 
+  box-shadow: 0 0 10px #66b2ff33;
+}
+
+#keywords::placeholder {
+  font-size: 26px;
+  font-weight: 300;
+}
+
+#searchButton {
+  flex: none; /* 固定按鈕寬度 */
+  width: 120px; /* 按鈕固定寬度 */
+  background-color: rgb(245, 204, 255);
+  border: 1px solid #d375e6;
+}
+
+.divider {
+  border: none;
+  border-bottom: 1px solid #ccc; 
+  margin: 20px auto; 
+  width: 100%;
+}
+
+#result {
+  list-style: none;
+  padding: 0 10px;
+  margin: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#result li {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+  line-height: 1.6; /* 讓站名和地址之間行距變大 */
+}
+
+/* 去掉最後一筆資料的底線 */
+#result li:last-child {
+  border-bottom: none;
+}
+
+#result li::first-line {
+  font-size: 18px;
+  font-weight: 360;
+}
+
+#result li::before {
+  content: "\f206"; /* Font Awesome 的腳踏車 icon 編碼 */
+  font-family: "Font Awesome 6 Free"; /* 設定字型 才會顯示出來 */
+  font-weight: 900; /* 有些圖示需要 bold 才會顯示 */
+  margin-right: 5px; /* 與站名間距 */
+  vertical-align: middle;
+}
+
+#result li .address {
+  color: gray;
+  font-size: 16px;
+  font-weight: 100;
+}
